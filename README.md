@@ -7,7 +7,7 @@ Site : https://maths.kotchami.com (version d'essai)
 
 - Une page d’accueil qui présente chaque labo par une question
 - Révisions espacées, exercices avec erreurs expliquées, deux jeux de calcul
-- 15 laboratoires : calcul, fractions, nombres, fractales, tables sur le cercle, zéro, fonctions, hasard, nombres géants, abeilles, nombres complexes, géométrie, suites et séries, courbes et coniques, géométrie dans l'espace
+- 18 laboratoires : calcul, fractions, nombres, fractales, tables sur le cercle, zéro, fonctions, hasard, nombres géants, abeilles, puissances et logarithmes, vecteurs et matrices, dérivée et mouvement, nombres complexes, géométrie, suites et séries, courbes et coniques, géométrie dans l'espace
 - Une carte de 36 notions, de la 6e à la terminale, et des parcours guidés
 - Des fiches à imprimer pour la classe
 - Gratuit, sans compte, sans publicité ; utilisable sans connexion après la première visite
