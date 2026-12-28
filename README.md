@@ -1,2 +1,19 @@
-# Mathematics-Quest
-An interactive, multilingual and cross-platform mathematics learning and exploration ecosystem developed by KOTCHAMI RUCHE.
+# Mathematics Quest
+
+Laboratoires de mathématiques interactifs, en français, en anglais et en arabe.
+**Voir · Manipuler · Comprendre · Démontrer · Créer**
+
+Site : https://maths.kotchami.com (version d'essai)
+
+- 11 laboratoires : tables sur le cercle, zéro, fonctions, hasard, nombres géants, abeilles, nombres complexes, géométrie, suites et séries, courbes et coniques, géométrie dans l'espace
+- Une carte de 36 notions, de la 6e à la terminale, et des parcours guidés
+- Des fiches à imprimer pour la classe
+- Gratuit, sans compte, sans publicité ; utilisable sans connexion après la première visite
+
+Ce dépôt contient seulement le site construit. Ces fichiers sont produits automatiquement : une modification faite ici serait perdue à la version suivante.
+
+Les composants utilisés et leurs licences sont dans `licences.txt`. Le reste appartient à son auteur, tous droits réservés pour l'instant.
+
+Contact : contact@kotchami.com
+
+Un produit KOTCHAMI RUCHE. *Soli Deo Gloria*
