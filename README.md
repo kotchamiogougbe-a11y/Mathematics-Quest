@@ -6,7 +6,7 @@ Laboratoires de mathématiques interactifs, en français, en anglais et en arabe
 Site : https://maths.kotchami.com (version d'essai)
 
 - Une page d’accueil qui présente chaque labo par une question
-- Révisions espacées, exercices avec erreurs expliquées, quatre jeux
+- Révisions espacées, exercices avec erreurs expliquées, détour vers le sujet d’avant quand un sujet résiste, quatre jeux
 - 23 laboratoires : reliefs et surfaces, équations différentielles et chaos, statistiques, graphes et chemins, ensembles et logique, calcul, fractions, nombres, fractales, tables sur le cercle, zéro, fonctions, hasard, nombres géants, abeilles, puissances et logarithmes, vecteurs et matrices, dérivée et mouvement, nombres complexes, géométrie, suites et séries, courbes et coniques, géométrie dans l'espace
 - Une carte de 36 notions, de la 6e à la terminale, et des parcours guidés
 - Des fiches à imprimer pour la classe
