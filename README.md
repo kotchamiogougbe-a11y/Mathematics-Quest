@@ -16,6 +16,6 @@ Ce dépôt contient seulement le site construit. Ces fichiers sont produits auto
 
 Les composants utilisés et leurs licences sont dans `licences.txt`. Le reste appartient à son auteur, tous droits réservés pour l'instant.
 
-Contact : contact@kotchami.com
+Proposer une idée, signaler un problème ou contribuer : page « Construire avec nous » du site. Contact : contact@kotchami.com
 
 Un produit KOTCHAMI RUCHE. *Soli Deo Gloria*
