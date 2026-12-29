@@ -3,7 +3,7 @@
 Laboratoires de mathématiques interactifs, en français, en anglais et en arabe.
 **Voir · Manipuler · Comprendre · Démontrer · Créer**
 
-Site : https://maths.kotchami.com (version d'essai)
+Site : https://math.kotchami.com (version d'essai)
 
 - Une page d’accueil qui présente chaque labo par une question
 - Révisions espacées, exercices avec erreurs expliquées, détour vers le sujet d’avant quand un sujet résiste, quatre jeux
